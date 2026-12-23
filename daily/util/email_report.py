@@ -673,13 +673,36 @@ def _poster_file(row: dict) -> Path | None:
     return None
 
 
+def _is_designed_poster(data: bytes) -> bool:
+    try:
+        picture = Image.open(io.BytesIO(data))
+        return picture.size == (900, 1120)
+    except Exception:
+        return False
+
+
+def _ownex_card(row: dict) -> bytes | None:
+    try:
+        from util.web_posters import make_poster
+
+        return make_poster(row, None)
+    except Exception:
+        return None
+
+
 def collect_posters(rows: list[dict]) -> list[bytes | None]:
     posters: list[bytes | None] = []
     for row in rows:
         path = _poster_file(row)
         if path:
-            posters.append(path.read_bytes())
-            LOGGER.info(f"[메일] 홈과 같은 전시 사진을 넣었습니다: {(row.get('title') or '')[:40]}")
+            saved = path.read_bytes()
+            if _is_designed_poster(saved):
+                card = _ownex_card(row)
+                posters.append(card or saved)
+                LOGGER.info(f"[메일] 작품 사진이 없어 오넥스 카드를 넣었습니다: {(row.get('title') or '')[:40]}")
+            else:
+                posters.append(saved)
+                LOGGER.info(f"[메일] 홈과 같은 전시 사진을 넣었습니다: {(row.get('title') or '')[:40]}")
             continue
         if row.get("image_bytes"):
             posters.append(row["image_bytes"])
@@ -689,17 +712,15 @@ def collect_posters(rows: list[dict]) -> list[bytes | None]:
         if url:
             row["image_url"] = url
         if not image_bytes:
-            try:
-                from util.web_posters import make_poster
-
-                image_bytes = make_poster(row, None)
-            except Exception:
-                image_bytes = None
+            image_bytes = _ownex_card(row)
+            posters.append(image_bytes)
+            if image_bytes:
+                LOGGER.info(f"[메일] 작품 사진이 없어 오넥스 카드를 넣었습니다: {(row.get('title') or '')[:40]}")
+            else:
+                LOGGER.info(f"[메일] 작품 사진이 없어 일정 그림을 씁니다: {(row.get('title') or '')[:40]}")
+            continue
         posters.append(image_bytes)
-        if image_bytes:
-            LOGGER.info(f"[메일] 홈과 같은 전시 사진을 넣었습니다: {(row.get('title') or '')[:40]}")
-        else:
-            LOGGER.info(f"[메일] 작품 사진이 없어 일정 그림을 씁니다: {(row.get('title') or '')[:40]}")
+        LOGGER.info(f"[메일] 홈과 같은 전시 사진을 넣었습니다: {(row.get('title') or '')[:40]}")
     return posters
 
 

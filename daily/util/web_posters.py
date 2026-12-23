@@ -13,16 +13,36 @@ from util.show_images import official_image_for, reset_used_images, take_unique_
 
 ROOT = Path(__file__).resolve().parent.parent
 POSTER_DIR = ROOT / "web" / "posters"
-FONT_REGULAR = Path(r"C:\Windows\Fonts\malgun.ttf")
-FONT_BOLD = Path(r"C:\Windows\Fonts\malgunbd.ttf")
+FONT_REGULAR = [
+    Path(r"C:\Windows\Fonts\malgun.ttf"),
+    Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"),
+    Path("/usr/share/fonts/truetype/noto/NotoSansCJK-Regular.ttc"),
+    Path("/usr/share/fonts/truetype/noto/NotoSansKR-Regular.otf"),
+    Path("/usr/share/fonts/truetype/nanum/NanumGothic.ttf"),
+]
+FONT_BOLD = [
+    Path(r"C:\Windows\Fonts\malgunbd.ttf"),
+    Path("/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"),
+    Path("/usr/share/fonts/truetype/noto/NotoSansCJK-Bold.ttc"),
+    Path("/usr/share/fonts/truetype/noto/NotoSansKR-Bold.otf"),
+    Path("/usr/share/fonts/truetype/nanum/NanumGothicBold.ttf"),
+]
 LOGGER = get_logger()
 
 
 def _font(size: int, bold: bool = False):
-    path = FONT_BOLD if bold and FONT_BOLD.exists() else FONT_REGULAR
-    if path.exists():
-        return ImageFont.truetype(str(path), size)
-    return ImageFont.load_default()
+    paths = FONT_BOLD + FONT_REGULAR if bold else FONT_REGULAR + FONT_BOLD
+    for path in paths:
+        if not path.exists():
+            continue
+        try:
+            return ImageFont.truetype(str(path), size)
+        except Exception:
+            continue
+    try:
+        return ImageFont.load_default(size=size)
+    except TypeError:
+        return ImageFont.load_default()
 
 
 def poster_id(row: dict) -> str:
@@ -41,9 +61,25 @@ def _designed_title(title: str) -> str:
         return marked.group(1).strip()
     clean = raw.replace("〈", "").replace("〉", "").replace("《", "").replace("》", "")
     clean = re.sub(r"\s+", " ", clean).strip()
-    if len(clean) > 34:
-        return clean[:32].rstrip() + "…"
+    if len(clean) > 80:
+        return clean[:78].rstrip() + "…"
     return clean or "OWNEX"
+
+
+def _tokens(text: str) -> list[str]:
+    tokens: list[str] = []
+    buf = ""
+    for char in text:
+        if char.isspace():
+            if buf:
+                tokens.append(buf)
+                buf = ""
+            tokens.append(" ")
+            continue
+        buf += char
+    if buf:
+        tokens.append(buf)
+    return tokens
 
 
 def _wrap(draw, text: str, font, max_width: int, limit: int = 5) -> list[str]:
@@ -52,17 +88,53 @@ def _wrap(draw, text: str, font, max_width: int, limit: int = 5) -> list[str]:
         return [""]
     lines: list[str] = []
     current = ""
-    for char in text:
-        trial = current + char
+
+    def flush() -> None:
+        nonlocal current
+        if current.strip():
+            lines.append(current.strip())
+        current = ""
+
+    for token in _tokens(text):
+        if token == " ":
+            if current and draw.textlength(current + " ", font=font) <= max_width:
+                current += " "
+            elif current:
+                flush()
+            continue
+        trial = current + token
         if draw.textlength(trial, font=font) <= max_width:
             current = trial
-        else:
-            if current:
-                lines.append(current)
-            current = char
-    if current:
-        lines.append(current)
-    return lines[:limit]
+            continue
+        if current.strip():
+            flush()
+        if draw.textlength(token, font=font) <= max_width:
+            current = token
+            continue
+        for char in token:
+            trial = current + char
+            if draw.textlength(trial, font=font) <= max_width:
+                current = trial
+            else:
+                flush()
+                current = char
+    flush()
+    return (lines or [""])[:limit]
+
+
+def _wrap_title(draw, text: str, font, max_width: int, limit: int = 5) -> list[str]:
+    text = (text or "").replace("\n", " ").strip()
+    if not text:
+        return [""]
+    marked = re.search(r"[:：]", text)
+    if marked and draw.textlength(text, font=font) > max_width:
+        left = text[: marked.end()].strip()
+        right = text[marked.end() :].strip()
+        if right:
+            head = [left] if draw.textlength(left, font=font) <= max_width else _wrap(draw, left, font, max_width, limit)
+            tail = _wrap(draw, right, font, max_width, limit)
+            return (head + tail)[:limit]
+    return _wrap(draw, text, font, max_width, limit)
 
 
 def _open_art(data: bytes) -> Image.Image | None:
@@ -112,31 +184,38 @@ def _designed_canvas(title: str) -> Image.Image:
         color = _blend(top, mid, t / 0.55) if t < 0.55 else _blend(mid, bottom, (t - 0.55) / 0.45)
         draw.line((0, y, width, y), fill=color)
     clean = _designed_title(title)
-    max_w, max_h = width - 140, 460
-    title_size = 48
+    max_w, max_h = width - 100, 560
+    title_size = 60
     title_font = _font(title_size, bold=True)
-    lines = _wrap(draw, clean, title_font, max_w, 6)
-    line_h = 58
-    for size in range(82, 39, -2):
-        trial_font = _font(size, bold=True)
-        trial_lines = _wrap(draw, clean, trial_font, max_w, 20)
-        trial_h = int(size * 1.18)
-        widest = max((draw.textlength(line, font=trial_font) for line in trial_lines), default=0)
-        if len(trial_lines) > 3:
-            continue
-        if widest <= max_w and len(trial_lines) * trial_h <= max_h:
-            title_size = size
-            title_font = trial_font
-            lines = trial_lines
-            line_h = trial_h
+    lines = _wrap_title(draw, clean, title_font, max_w, 6)
+    line_h = 72
+    fitted = False
+    for max_lines in (3, 4):
+        for size in range(104, 51, -2):
+            trial_font = _font(size, bold=True)
+            trial_lines = _wrap_title(draw, clean, trial_font, max_w, 20)
+            trial_h = int(size * 1.2)
+            widest = max((draw.textlength(line, font=trial_font) for line in trial_lines), default=0)
+            if len(trial_lines) > max_lines:
+                continue
+            if len(clean) > 1 and any(len(line) == 1 for line in trial_lines):
+                continue
+            if widest <= max_w and len(trial_lines) * trial_h <= max_h:
+                title_size = size
+                title_font = trial_font
+                lines = trial_lines
+                line_h = trial_h
+                fitted = True
+                break
+        if fitted:
             break
-    brand_size = max(40, int(round(title_size * 0.8)))
+    brand_size = max(60, int(round(title_size * 0.76)))
     brand = _font(brand_size, bold=True)
     label = "OWNEX"
-    gap = max(8, int(brand_size * 0.16))
+    gap = max(10, int(brand_size * 0.16))
     brand_w = sum(draw.textlength(ch, font=brand) for ch in label) + gap * (len(label) - 1)
     x = (width - brand_w) / 2
-    brand_y = 120
+    brand_y = 96
     for ch in label:
         draw.text((x, brand_y), ch, font=brand, fill=mark)
         x += draw.textlength(ch, font=brand) + gap

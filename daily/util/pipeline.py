@@ -61,7 +61,7 @@ def run_pipeline(today: date | None = None) -> list[dict]:
     LOGGER.info(f"[기간] {start.isoformat()} ~ {end.isoformat()}")
 
     collected: list[dict] = []
-    skip_browser = os.getenv("OWNEX_SKIP_BROWSER", "").strip() in {"1", "true", "yes"} or os.getenv("CI", "").strip() == "true"
+    skip_browser = os.getenv("OWNEX_SKIP_BROWSER", "").strip() in {"1", "true", "yes"}
     if skip_browser:
         LOGGER.info("[단계] 클라우드에서는 사이트 수집을 건너뛰고 화제 전시를 씁니다.")
     else:
@@ -211,8 +211,8 @@ def run_pipeline(today: date | None = None) -> list[dict]:
     else:
         LOGGER.info(f"[단계] 메일은 건너뜁니다. {send_reason}")
     write_last_run(end)
-    if os.getenv("OWNEX_SKIP_WEB", "").strip() in {"1", "true", "yes"} or os.getenv("CI", "").strip() == "true":
-        LOGGER.info("[홈] 클라우드에서는 홈페이지 저장을 건너뜁니다.")
+    if os.getenv("OWNEX_SKIP_WEB", "").strip() in {"1", "true", "yes"}:
+        LOGGER.info("[홈] 홈페이지 저장을 건너뜁니다.")
     else:
         try:
             write_web_data(email_rows=rows, calendar_rows=calendar_rows)

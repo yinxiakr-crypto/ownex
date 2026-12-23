@@ -42,6 +42,14 @@ def _key(row: dict) -> tuple[str, str, str, str]:
     )
 
 
+def is_garbled_text(text: str) -> bool:
+    return "\ufffd" in (text or "")
+
+
+def is_garbled_row(row: dict) -> bool:
+    return any(is_garbled_text(row.get(field) or "") for field in ("title", "venue", "venue_address", "summary"))
+
+
 def _year_of(row: dict, fallback: int) -> int:
     raw = (row.get("collected_date") or "").strip()
     if len(raw) >= 4 and raw[:4].isdigit():
@@ -110,6 +118,8 @@ def load_all_rows() -> list[dict]:
     rows: list[dict] = []
     for path in _iter_csv_paths():
         for row in _read_rows(path):
+            if is_garbled_row(row):
+                continue
             item_key = _key(row)
             if item_key in seen:
                 continue

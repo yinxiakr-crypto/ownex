@@ -1988,7 +1988,7 @@
     });
   }
 
-  const ASSET_VER = "20261124a";
+  const ASSET_VER = "20261224a";
 
   function assetUrl(src) {
     const value = String(src || "");
