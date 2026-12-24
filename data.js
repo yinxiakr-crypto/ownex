@@ -492,10 +492,11 @@ window.OWNEX = {
       "end_date": "2027-09-19",
       "reservation_open_date": "2026-10-27",
       "summary": "어린이박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
+      "has_art": true,
+      "letterbox": false,
       "poster": "posters/5f3515340317.jpg"
     },
     {
@@ -543,11 +544,10 @@ window.OWNEX = {
       "end_date": "2026-11-15",
       "reservation_open_date": "2026-10-20",
       "summary": "서울공예박물관",
-      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
+      "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
+      "has_art": false,
       "poster": "posters/90f4dd332898.jpg"
     },
     {
@@ -1222,7 +1222,7 @@ window.OWNEX = {
       "end_date": "2026-10-31",
       "reservation_open_date": "2026-07-25",
       "summary": "르네상스",
-      "image_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/07/24111307/20260724021306-20260724_021306-832x561.jpg",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "source_urls": "https://gaudiseoul.com/",
       "score_reason": "3곳포털홍보, 세계인기:가우디, 가우디, 르네상스, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관",
       "has_art": true,
@@ -1294,11 +1294,11 @@ window.OWNEX = {
       "end_date": "2026-10-24",
       "reservation_open_date": "2026-05-28",
       "summary": "서울공예박물관",
-      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1967",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/03/%ED%8C%94%EA%B0%81%EB%82%98%EC%A0%84%ED%95%A8.jpg?utm_source=ko.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
       "has_art": true,
-      "letterbox": true,
+      "letterbox": false,
       "poster": "posters/351107469824.jpg"
     },
     {
@@ -1330,11 +1330,10 @@ window.OWNEX = {
       "end_date": "2027-08-29",
       "reservation_open_date": "2026-04-21",
       "summary": "서울공예박물관",
-      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1900",
+      "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": true,
-      "letterbox": true,
+      "has_art": false,
       "poster": "posters/6e1618594e17.jpg"
     },
     {
@@ -1365,11 +1364,10 @@ window.OWNEX = {
       "end_date": "2026-12-31",
       "reservation_open_date": "2025-06-20",
       "summary": "서울공예박물관",
-      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1722",
+      "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": true,
-      "letterbox": true,
+      "has_art": false,
       "poster": "posters/3c13cdb23009.jpg"
     },
     {
@@ -1392,7 +1390,7 @@ window.OWNEX = {
   ],
   "email": [
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "서도호",
       "venue": "국립현대미술관 서울",
       "venue_address": "서울 종로구 삼청로 30",
@@ -1407,7 +1405,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:서도호, 서도호, 아시아작가:서도호, 현대미술, 작가작품전, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "게오르그 바젤리츠",
       "venue": "세화미술관",
       "venue_address": "서울 종로구 새문안로 68 흥국생명빌딩",
@@ -1422,7 +1420,7 @@ window.OWNEX = {
       "score_reason": "대표작품, 3곳포털홍보, 세계인기:바젤리츠, 바젤리츠, 근현대, 작가작품전, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "구정아: 우스모스",
       "venue": "리움미술관",
       "venue_address": "서울 용산구 이태원로55길 60-16",
@@ -1437,7 +1435,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:구정아, 구정아, 아시아작가:구정아, 개인전, 작가작품전, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "솔 르윗: Open Structure",
       "venue": "아모레퍼시픽미술관",
       "venue_address": "서울 용산구 한강대로 100",
@@ -1452,7 +1450,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "[도슨트 특강] 샤갈 액츄얼리",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1467,7 +1465,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "《샤갈, 너머의 여정》 도슨트",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1482,7 +1480,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "샤갈, 너머의 여정",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1497,7 +1495,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "About Us",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1512,7 +1510,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "[전시 연계] AFTER HOURS: DATA IN MOTION",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1522,12 +1520,12 @@ window.OWNEX = {
       "end_date": "2026-12-27",
       "reservation_open_date": "2026-12-20",
       "summary": "[전시 연계] AFTER HOURS: DATA IN …",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "레픽 아나돌, 기계 기억: 우주",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1537,12 +1535,12 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-11-17",
       "summary": "레픽 아나돌, 기계 기억: 우주",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "정원 프로젝트: 새겨지는 것들",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1552,12 +1550,12 @@ window.OWNEX = {
       "end_date": "2027-03-07",
       "reservation_open_date": "2026-08-30",
       "summary": "정원 프로젝트: 새겨지는 것들",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "DDP in situ 2026",
       "venue": "DDP 동대문디자인플라자",
       "venue_address": "서울 중구 을지로 281",
@@ -1572,7 +1570,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "The Longest Beginning",
       "venue": "DDP 동대문디자인플라자",
       "venue_address": "서울 중구 을지로 281",
@@ -1587,7 +1585,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "WHAT'S ON",
       "venue": "디뮤지엄",
       "venue_address": "서울 용산구 독서당로 29-8 한남",
@@ -1602,7 +1600,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "《나무의 비밀》 - 소목장세미와 만나는 나무공예",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1612,12 +1610,12 @@ window.OWNEX = {
       "end_date": "2027-09-19",
       "reservation_open_date": "2026-10-27",
       "summary": "어린이박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉문화행사서울시립 사진미술관2026/12/19~2027/04/04",
       "venue": "서울시립미술관",
       "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
@@ -1632,7 +1630,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "漆-옻나무에서 칠기로",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1647,7 +1645,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "공예동행@쇼윈도 #7. Souvenirs: 장소의 기억들",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1662,7 +1660,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "공예협력전시 《안동별궁, 시간의 겹》",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1677,7 +1675,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "국제교류전 《사운드는 언제나 살아있다》",
       "venue": "서울시립미술관",
       "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
@@ -1694,7 +1692,7 @@ window.OWNEX = {
   ],
   "calendar": [
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "서도호",
       "venue": "국립현대미술관 서울",
       "venue_address": "서울 종로구 삼청로 30",
@@ -1709,7 +1707,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:서도호, 서도호, 아시아작가:서도호, 현대미술, 작가작품전, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "게오르그 바젤리츠",
       "venue": "세화미술관",
       "venue_address": "서울 종로구 새문안로 68 흥국생명빌딩",
@@ -1724,7 +1722,7 @@ window.OWNEX = {
       "score_reason": "대표작품, 3곳포털홍보, 세계인기:바젤리츠, 바젤리츠, 근현대, 작가작품전, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "구정아: 우스모스",
       "venue": "리움미술관",
       "venue_address": "서울 용산구 이태원로55길 60-16",
@@ -1739,7 +1737,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:구정아, 구정아, 아시아작가:구정아, 개인전, 작가작품전, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "솔 르윗: Open Structure",
       "venue": "아모레퍼시픽미술관",
       "venue_address": "서울 용산구 한강대로 100",
@@ -1754,7 +1752,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-24",
+      "collected_date": "2026-12-25",
       "title": "《샤갈, 너머의 여정》 도슨트",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1781,70 +1779,7 @@ window.OWNEX = {
   },
   "saved": {
     "rev": "visits-20260907",
-    "notes": {
-      "윤형근을 다시 상상하다|PKM갤러리|2026-08-26|2026-10-03": {
-        "visited": false,
-        "at": "2026-09-03"
-      },
-      "구정아: 우스모스|리움미술관|2026-09-05|2026-12-27": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "가우디: 서울에서 다시 태어나다|신사하우스|2026-08-01|2026-10-31": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "게오르그 바젤리츠|세화미술관|2026-08-13|2026-12-27": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "뱅크시 : Still Here|더현대 서울 ALT.1|2026-07-22|2026-11-03": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "박서보: 변하는 변하지 않는|국제갤러리|2026-08-24|2026-10-18": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "큐비스트: 시각의 혁신가들|퐁피두센터 한화|2026-06-04|2026-10-04": {
-        "visited": true,
-        "at": "2026-09-03"
-      },
-      "김희천: 두더지들|서울시립 서서울미술관|2026-08-20|2026-11-08": {
-        "visited": true,
-        "at": "2026-09-03"
-      }
-    },
-    "feels": [
-      {
-        "id": "seed-cubist",
-        "title": "큐비스트 감상",
-        "body": "유럽의 거장 큐비스트들을 통해 한국의 나헤석, 김환기 작가 등 한국 근현대 미술가들이 오버랩되어 한국의 큐비즘의 태동을 만난 것 같았다.",
-        "at": "2026-09-03",
-        "showId": "큐비스트: 시각의 혁신가들|퐁피두센터 한화|2026-06-04|2026-10-04",
-        "by": "은하",
-        "byId": "owner",
-        "ownerSeed": true
-      },
-      {
-        "id": "1788479088443",
-        "title": "김희천: 두더지들",
-        "body": "바쁜 현대 사회를 살아 가면서 잠깐 빠져 나오게\n해 주는 작품이었습니다.",
-        "at": "2026-09-03",
-        "showId": "김희천: 두더지들|서울시립 서서울미술관|2026-08-20|2026-11-08",
-        "by": "은하",
-        "byId": "owner",
-        "ownerSeed": true
-      },
-      {
-        "id": "chpehc-banksy-20260908",
-        "title": "뱅크시 : Still Here",
-        "body": "굿",
-        "at": "2026-09-08",
-        "showId": "뱅크시 : Still Here|더현대 서울 ALT.1|2026-07-22|2026-11-03",
-        "by": "chpehc",
-        "byId": "chpehc"
-      }
-    ]
+    "notes": {},
+    "feels": []
   }
 };

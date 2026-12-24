@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Personal Exhibition Scheduler//KO
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:서도호-2026-08-27@exhibition-local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270210
+SUMMARY:서도호
+LOCATION:국립현대미술관 서울 서울 종로구 삼청로 30
+DESCRIPTION:현대미술 국립현대미술관 https://www.mmca.go.kr/exhibits/exhibitsList.do
+END:VEVENT
+BEGIN:VEVENT
+UID:게오르그 바젤리츠-2026-08-13@exhibition-local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+SUMMARY:게오르그 바젤리츠
+LOCATION:세화미술관 서울 종로구 새문안로 68 흥국생명빌딩
+DESCRIPTION:세화미술관 https://sehwamuseum.org/exhibition/%ea%b2%8c%ec%98%a4%eb%a5%b4%ea%b7%b8-%eb%b0%94%ec%a0%a4%eb%a6%ac%ec%b8%a0/
+END:VEVENT
+BEGIN:VEVENT
+UID:구정아: 우스모스-2026-09-05@exhibition-local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+SUMMARY:구정아: 우스모스
+LOCATION:리움미술관 서울 용산구 이태원로55길 60-16
+DESCRIPTION:리움미술관 https://www.leeum.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:솔 르윗: Open Structure-2026-09-01@exhibition-local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270301
+SUMMARY:솔 르윗: Open Structure
+LOCATION:아모레퍼시픽미술관 서울 용산구 한강대로 100
+DESCRIPTION:아모레퍼시픽미술관 https://www.apma.amorepacific.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:《샤갈\, 너머의 여정》 도슨트-2026-12-01@exhibition-local
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20270201
+SUMMARY:《샤갈\, 너머의 여정》 도슨트
+LOCATION:퐁피두센터 한화 서울 영등포구 63로 50 여의도 63빌딩
+DESCRIPTION:《샤갈\, 너머의 여정》 도슨트 https://www.centrepompidou-hanwha.kr/
+END:VEVENT
+END:VCALENDAR
