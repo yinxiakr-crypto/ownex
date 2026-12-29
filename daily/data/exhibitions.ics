@@ -4,7 +4,7 @@ PRODID:-//Personal Exhibition Scheduler//KO
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:서도호-2026-08-27@exhibition-local
-DTSTART;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270210
 SUMMARY:서도호
 LOCATION:국립현대미술관 서울 서울 종로구 삼청로 30
@@ -12,7 +12,7 @@ DESCRIPTION:현대미술 국립현대미술관 https://www.mmca.go.kr/exhibits/e
 END:VEVENT
 BEGIN:VEVENT
 UID:솔 르윗: Open Structure-2026-09-01@exhibition-local
-DTSTART;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270301
 SUMMARY:솔 르윗: Open Structure
 LOCATION:아모레퍼시픽미술관 서울 용산구 한강대로 100
@@ -20,7 +20,7 @@ DESCRIPTION:아모레퍼시픽미술관 https://www.apma.amorepacific.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:《샤갈\, 너머의 여정》 도슨트-2026-12-01@exhibition-local
-DTSTART;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270201
 SUMMARY:《샤갈\, 너머의 여정》 도슨트
 LOCATION:퐁피두센터 한화 서울 영등포구 63로 50 여의도 63빌딩
@@ -28,7 +28,7 @@ DESCRIPTION:《샤갈\, 너머의 여정》 도슨트 https://www.centrepompidou
 END:VEVENT
 BEGIN:VEVENT
 UID:샤갈\, 너머의 여정-2026-11-24@exhibition-local
-DTSTART;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270329
 SUMMARY:샤갈\, 너머의 여정
 LOCATION:퐁피두센터 한화 서울 영등포구 63로 50 여의도 63빌딩
@@ -36,7 +36,7 @@ DESCRIPTION:샤갈\, 너머의 여정 https://www.centrepompidou-hanwha.kr/
 END:VEVENT
 BEGIN:VEVENT
 UID:About Us-2026-12-12@exhibition-local
-DTSTART;VALUE=DATE:20261228
+DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20270329
 SUMMARY:About Us
 LOCATION:퐁피두센터 한화 서울 영등포구 63로 50 여의도 63빌딩
