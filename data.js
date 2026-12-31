@@ -69,6 +69,23 @@ window.OWNEX = {
       "poster": "posters/aef9dabff696.jpg"
     },
     {
+      "collected_date": "2026-12-31",
+      "title": "슬로우 아트 데이",
+      "venue": "디뮤지엄",
+      "venue_address": "서울 용산구 독서당로 29-8 한남",
+      "region_tag": "[서울]",
+      "reservation_url": "https://www.daelimmuseum.org/",
+      "start_date": "2026-12-19",
+      "end_date": "2027-06-27",
+      "reservation_open_date": "2026-12-12",
+      "summary": "슬로우 아트 데이",
+      "image_url": "",
+      "source_urls": "https://www.daelimmuseum.org/",
+      "score_reason": "주요미술관, 지정미술관",
+      "has_art": false,
+      "poster": "posters/7b8a834640f4.jpg"
+    },
+    {
       "collected_date": "2026-12-07",
       "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
       "venue": "서울시립미술관",
@@ -320,7 +337,7 @@ window.OWNEX = {
       "end_date": "2026-11-29",
       "reservation_open_date": "2026-11-19",
       "summary": "메리고라운드",
-      "image_url": "https://www.sac.or.kr/upfile/uploadfile/asa/banner/banner/kr/2026/12/fcb18e8c5cb269e4c99cfb87bfb6ebe5.webp",
+      "image_url": "https://www.sac.or.kr/upfile/uploadfile/asa/banner/banner/kr/2026/12/2edc8312d2277cc6de304a180180257c.jpg",
       "source_urls": "https://www.sac.or.kr/site/main/program/schedule?tab=3",
       "score_reason": "주요미술관, 서울",
       "has_art": true,
@@ -525,10 +542,11 @@ window.OWNEX = {
       "end_date": "2027-09-19",
       "reservation_open_date": "2026-10-27",
       "summary": "어린이박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=2017",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
+      "has_art": true,
+      "letterbox": false,
       "poster": "posters/5f3515340317.jpg"
     },
     {
@@ -611,7 +629,7 @@ window.OWNEX = {
       "end_date": "2026-12-06",
       "reservation_open_date": "2026-10-16",
       "summary": "AS ______ AS POSSIBLE",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
       "has_art": true,
@@ -1112,11 +1130,10 @@ window.OWNEX = {
       "end_date": "2026-10-04",
       "reservation_open_date": "2026-08-25",
       "summary": "《큐비스트: 시각의 혁신가들》 도슨트 투어",
-      "image_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/Georges_Braque%2C_1908%2C_Maisons_et_arbre%2C_oil_on_canvas%2C_40.5_x_32.5_cm%2C_Lille_M%C3%A9tropole_Museum_of_Modern%2C_Contemporary_and_Outsider_Art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_url": "",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "큐비스트, 미술사가치, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
+      "has_art": false,
       "poster": "posters/6f1e170bfe81.jpg"
     },
     {
@@ -1309,7 +1326,7 @@ window.OWNEX = {
       "end_date": "2026-10-04",
       "reservation_open_date": "2026-05-28",
       "summary": "큐비스트: 시각의 혁신가들",
-      "image_url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Pablo_Picasso%2C_1910%2C_Girl_with_a_Mandolin_%28Fanny_Tellier%29%2C_oil_on_canvas%2C_100.3_x_73.6_cm%2C_Museum_of_Modern_Art_New_York..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "큐비스트, 주요미술관, 지정미술관",
       "has_art": true,
@@ -1363,11 +1380,10 @@ window.OWNEX = {
       "end_date": "2027-08-29",
       "reservation_open_date": "2026-04-21",
       "summary": "서울공예박물관",
-      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1900",
+      "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": true,
-      "letterbox": true,
+      "has_art": false,
       "poster": "posters/6e1618594e17.jpg"
     },
     {
@@ -1425,7 +1441,7 @@ window.OWNEX = {
   ],
   "email": [
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "서도호",
       "venue": "국립현대미술관 서울",
       "venue_address": "서울 종로구 삼청로 30",
@@ -1440,7 +1456,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:서도호, 서도호, 아시아작가:서도호, 현대미술, 작가작품전, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "솔 르윗: Open Structure",
       "venue": "아모레퍼시픽미술관",
       "venue_address": "서울 용산구 한강대로 100",
@@ -1455,22 +1471,22 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
-      "title": "[도슨트 특강] 샤갈 액츄얼리",
+      "collected_date": "2026-12-31",
+      "title": "큐비스트: 시각의 혁신가들",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
       "region_tag": "[서울]",
       "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "reservation_open_date": "2026-12-19",
-      "summary": "[도슨트 특강] 샤갈 액츄얼리",
-      "image_url": "",
+      "start_date": "2026-06-04",
+      "end_date": "2026-10-04",
+      "reservation_open_date": "2026-05-28",
+      "summary": "피카소 현대미술",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
+      "score_reason": "세계인기:피카소, 피카소, 큐비즘, 미술사가치, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "《샤갈, 너머의 여정》 도슨트",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1485,7 +1501,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "샤갈, 너머의 여정",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1500,7 +1516,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "About Us",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1510,27 +1526,12 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-12-05",
       "summary": "About Us",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
-      "title": "[전시 연계] AFTER HOURS: DATA IN MOTION",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "reservation_open_date": "2026-12-20",
-      "summary": "[전시 연계] AFTER HOURS: DATA IN …",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "주요미술관, 가볼만함, 지정미술관"
-    },
-    {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "레픽 아나돌, 기계 기억: 우주",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1545,7 +1546,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "정원 프로젝트: 새겨지는 것들",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1555,12 +1556,12 @@ window.OWNEX = {
       "end_date": "2027-03-07",
       "reservation_open_date": "2026-08-30",
       "summary": "정원 프로젝트: 새겨지는 것들",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "DDP in situ 2026",
       "venue": "DDP 동대문디자인플라자",
       "venue_address": "서울 중구 을지로 281",
@@ -1575,7 +1576,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "The Longest Beginning",
       "venue": "DDP 동대문디자인플라자",
       "venue_address": "서울 중구 을지로 281",
@@ -1590,22 +1591,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
-      "title": "WHAT'S ON",
-      "venue": "디뮤지엄",
-      "venue_address": "서울 용산구 독서당로 29-8 한남",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.daelimmuseum.org/",
-      "start_date": "2026-10-30",
-      "end_date": "2027-05-30",
-      "reservation_open_date": "2026-10-23",
-      "summary": "WHAT'S ON",
-      "image_url": "",
-      "source_urls": "https://www.daelimmuseum.org/",
-      "score_reason": "주요미술관, 지정미술관"
-    },
-    {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "《나무의 비밀》 - 소목장세미와 만나는 나무공예",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1620,7 +1606,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "《눈을 감으면》",
       "venue": "서울시립미술관",
       "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
@@ -1630,12 +1616,12 @@ window.OWNEX = {
       "end_date": "2027-04-04",
       "reservation_open_date": "2026-12-11",
       "summary": "사진미술관",
-      "image_url": "https://sema.seoul.go.kr/resources/assets/images/photo-museum-info-1.jpg",
+      "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉문화행사서울시립 사진미술관2026/12/19~2027/04/04",
       "venue": "서울시립미술관",
       "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
@@ -1650,7 +1636,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "漆-옻나무에서 칠기로",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1665,7 +1651,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "공예동행@쇼윈도 #7. Souvenirs: 장소의 기억들",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1680,7 +1666,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "공예협력전시 《안동별궁, 시간의 겹》",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1695,7 +1681,7 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "서울라이트 DDP",
       "venue": "DDP 동대문디자인플라자",
       "venue_address": "서울 중구 을지로 281",
@@ -1710,7 +1696,22 @@ window.OWNEX = {
       "score_reason": "주요미술관, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
+      "title": "슬로우 아트 데이",
+      "venue": "디뮤지엄",
+      "venue_address": "서울 용산구 독서당로 29-8 한남",
+      "region_tag": "[서울]",
+      "reservation_url": "https://www.daelimmuseum.org/",
+      "start_date": "2026-12-19",
+      "end_date": "2027-06-27",
+      "reservation_open_date": "2026-12-12",
+      "summary": "슬로우 아트 데이",
+      "image_url": "",
+      "source_urls": "https://www.daelimmuseum.org/",
+      "score_reason": "주요미술관, 지정미술관"
+    },
+    {
+      "collected_date": "2026-12-31",
       "title": "에퀴녹스: 추분_춘분",
       "venue": "서울공예박물관",
       "venue_address": "서울 종로구 율곡로 396 안국",
@@ -1723,11 +1724,26 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관"
+    },
+    {
+      "collected_date": "2026-12-31",
+      "title": "웨인 티보 전 [The Order of Things]",
+      "venue": "DDP 동대문디자인플라자",
+      "venue_address": "서울 중구 을지로 281",
+      "region_tag": "[서울]",
+      "reservation_url": "https://www.ddp.or.kr/",
+      "start_date": "2026-09-19",
+      "end_date": "2027-02-21",
+      "reservation_open_date": "2026-09-12",
+      "summary": "웨인 티보 전 [The Order of Things]",
+      "image_url": "",
+      "source_urls": "https://www.ddp.or.kr/",
+      "score_reason": "주요미술관, 지정미술관"
     }
   ],
   "calendar": [
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "서도호",
       "venue": "국립현대미술관 서울",
       "venue_address": "서울 종로구 삼청로 30",
@@ -1742,7 +1758,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 국내선호:서도호, 서도호, 아시아작가:서도호, 현대미술, 작가작품전, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "솔 르윗: Open Structure",
       "venue": "아모레퍼시픽미술관",
       "venue_address": "서울 용산구 한강대로 100",
@@ -1757,7 +1773,7 @@ window.OWNEX = {
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "《샤갈, 너머의 여정》 도슨트",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1772,7 +1788,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "샤갈, 너머의 여정",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1787,7 +1803,7 @@ window.OWNEX = {
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
-      "collected_date": "2026-12-30",
+      "collected_date": "2026-12-31",
       "title": "About Us",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1797,7 +1813,7 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-12-05",
       "summary": "About Us",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관"
     }
