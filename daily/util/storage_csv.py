@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from util.logger import get_logger
+from util.normalize import collapse_shows
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -125,6 +126,7 @@ def load_all_rows() -> list[dict]:
                 continue
             seen.add(item_key)
             rows.append({field: row.get(field) or "" for field in FIELDS})
+    rows = collapse_shows(rows)
     rows.sort(key=lambda item: (item.get("start_date") or "", item.get("title") or ""), reverse=True)
     return rows
 

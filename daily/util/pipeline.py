@@ -10,7 +10,7 @@ from util.email_report import enrich_visuals, send_exhibition_email
 from util.google_calendar import sync_events
 from util.logger import get_logger
 from util.config_loader import csv_list
-from util.normalize import from_iso, is_main_region, overlaps, pick_calendar_rows
+from util.normalize import collapse_shows, from_iso, is_main_region, overlaps, pick_calendar_rows
 from util.ranker import merge_items, rank_items
 from util.sources_artbava import collect_artbava
 from util.sources_artmap import collect_artmap
@@ -118,11 +118,13 @@ def run_pipeline(today: date | None = None) -> list[dict]:
         return []
 
     LOGGER.info("[단계] 우선순위 선정")
-    top = rank_items(cfg, filtered, limit=email_cap)
+    filtered = collapse_shows(filtered)
+    top = collapse_shows(rank_items(cfg, filtered, limit=email_cap))
     if len(top) < min_email:
         extras = [item for item in filtered if item not in top]
         top.extend(extras[: min_email - len(top)])
         LOGGER.info(f"[단계] 최소 {min_email}건을 맞추기 위해 전시를 더함: {len(top)}건")
+    top = collapse_shows(top)
     if len(top) < min_email:
         LOGGER.info(f"[단계] 날짜 있는 전시가 {len(top)}건뿐입니다. 최소 {min_email}건에 못 미쳤습니다.")
     LOGGER.info("[단계] 시각 자료 확인")

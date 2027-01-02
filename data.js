@@ -14,59 +14,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.walkerhill.com/",
       "score_reason": "주요미술관, 서울",
-      "has_art": false,
-      "poster": "posters/c794c36adda6.jpg"
-    },
-    {
-      "collected_date": "2027-01-01",
-      "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2027-01-20",
-      "end_date": "2027-01-20",
-      "reservation_open_date": "2027-01-13",
-      "summary": "토크문화행사서울시립미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/34a8db77bb90.jpg"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "키즈 도슨트: 봉주르, 샤갈!",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2027-01-09",
-      "end_date": "2027-02-21",
-      "reservation_open_date": "2027-01-02",
-      "summary": "키즈 도슨트: 봉주르, 샤갈!",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/96a2806e6e2c.jpg"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "Young Explorers : 꼬꼬댁 샤갈",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-09",
-      "reservation_open_date": "2027-01-02",
-      "summary": "Young Explorers : 꼬꼬댁 샤갈",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/5adb40d644f9.jpg"
+      "poster": "posters/c794c36adda6.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2027-01-01",
@@ -82,42 +31,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/9e5ed580e481.jpg"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "[DDP in situ 2026] 여유",
-      "venue": "DDP 동대문디자인플라자",
-      "venue_address": "서울 중구 을지로 281",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.ddp.or.kr/",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "reservation_open_date": "2026-12-24",
-      "summary": "[DDP in situ 2026] 여유",
-      "image_url": "",
-      "source_urls": "https://www.ddp.or.kr/",
-      "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/aed00532c275.jpg"
-    },
-    {
-      "collected_date": "2026-09-23",
-      "title": "게오르그 바젤리츠 (Georg Baselitz)",
-      "venue": "세화미술관",
-      "venue_address": "서울 종로구 광화문",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.youtube.com/@도슨트정우철",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "reservation_open_date": "2026-12-20",
-      "summary": "세화미술관",
-      "image_url": "",
-      "source_urls": "https://www.youtube.com/@도슨트정우철",
-      "score_reason": "세계인기:바젤리츠, 바젤리츠, 주요미술관, 화제전시, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/559ea8819b7d.jpg"
+      "poster": "posters/9e5ed580e481.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-24",
@@ -133,25 +48,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/3dc98e425b1d.jpg"
-    },
-    {
-      "collected_date": "2026-12-24",
-      "title": "[도슨트 특강] 샤갈 액츄얼리",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "reservation_open_date": "2026-12-19",
-      "summary": "[도슨트 특강] 샤갈 액츄얼리",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/aef9dabff696.jpg"
+      "poster": "posters/3dc98e425b1d.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-31",
@@ -167,8 +65,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.daelimmuseum.org/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/7b8a834640f4.jpg"
+      "poster": "posters/7b8a834640f4.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-07",
@@ -184,42 +82,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/721550f05291.jpg"
-    },
-    {
-      "collected_date": "2026-12-02",
-      "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "reservation_open_date": "2026-12-11",
-      "summary": "추상 토크교육프로그램서울시립미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "추상, 주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/f9a3c21425ea.jpg"
-    },
-    {
-      "collected_date": "2026-12-24",
-      "title": "《눈을 감으면》 전시 연계 프로그램 〈사진의 이웃들〉문화행사서울시립 사진미술관2026/12/19~2027/04/04",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-12-18",
-      "end_date": "2027-04-04",
-      "reservation_open_date": "2026-12-11",
-      "summary": "사진미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/14d1dd758f1b.jpg"
+      "poster": "posters/721550f05291.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-30",
@@ -235,8 +99,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/90d5c3149444.jpg"
+      "poster": "posters/90d5c3149444.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-02",
@@ -249,11 +113,11 @@ window.OWNEX = {
       "end_date": "2026-12-31",
       "reservation_open_date": "2026-12-10",
       "summary": "서울라이트 DDP",
-      "image_url": "",
+      "image_url": "https://festival.seoul.go.kr/resources/culture/img/editor/funSeoul/editor_20260820102209_83232.jpg",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/6d1fd9c12b5a.jpg"
+      "poster": "posters/6d1fd9c12b5a.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-02",
@@ -266,11 +130,11 @@ window.OWNEX = {
       "end_date": "2027-01-31",
       "reservation_open_date": "2026-12-09",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/260be3fa9952.jpg"
+      "poster": "posters/260be3fa9952.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2027-01-01",
@@ -283,11 +147,11 @@ window.OWNEX = {
       "end_date": "2027-02-26",
       "reservation_open_date": "2026-12-08",
       "summary": "추상 전시서울시립미술관",
-      "image_url": "",
+      "image_url": "https://sema.seoul.go.kr/resources/assets/images/photo-museum-info-1.jpg",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "추상, 주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/dc9e38b1f0f5.jpg"
+      "poster": "posters/dc9e38b1f0f5.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-20",
@@ -300,11 +164,11 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-12-05",
       "summary": "About Us",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/06/1793923927708_79.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/f6fe1238b512.jpg"
+      "poster": "posters/f6fe1238b512.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-25",
@@ -320,8 +184,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.sac.or.kr/site/main/program/schedule?tab=3",
       "score_reason": "주요미술관, 서울",
-      "has_art": false,
-      "poster": "posters/cd1efdb252a0.jpg"
+      "poster": "posters/cd1efdb252a0.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-12-02",
@@ -337,8 +201,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/a5158c2c84f5.jpg"
+      "poster": "posters/a5158c2c84f5.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-24",
@@ -354,25 +218,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/1dc7f1d7c9d6.jpg"
-    },
-    {
-      "collected_date": "2026-12-07",
-      "title": "국제교류전 《사운드는 언제나 살아있다》전시서울시립 북서울미술관2026/12/10~2027/03/21",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-12-09",
-      "end_date": "2027-04-11",
-      "reservation_open_date": "2026-12-02",
-      "summary": "북서울미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/59b74af3c347.jpg"
+      "poster": "posters/1dc7f1d7c9d6.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2027-01-01",
@@ -388,42 +235,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.youtube.com/@도슨트정우철",
       "score_reason": "개인전, 작가작품전",
-      "has_art": false,
-      "poster": "posters/18e83c953f53.jpg"
-    },
-    {
-      "collected_date": "2026-12-06",
-      "title": "《샤갈, 너머의 여정》 정규 도슨트",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "reservation_open_date": "2026-11-24",
-      "summary": "《샤갈, 너머의 여정》 정규 도슨트",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/471a9da819ed.jpg"
-    },
-    {
-      "collected_date": "2026-12-24",
-      "title": "《샤갈, 너머의 여정》 도슨트",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-31",
-      "reservation_open_date": "2026-11-24",
-      "summary": "《샤갈, 너머의 여정》 도슨트",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/6f9d5d282c4f.jpg"
+      "poster": "posters/18e83c953f53.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-25",
@@ -436,12 +249,11 @@ window.OWNEX = {
       "end_date": "2027-02-28",
       "reservation_open_date": "2026-11-24",
       "summary": "워커힐미술관",
-      "image_url": "https://www.walkerhill.com/assets/hub/global/images/etc/idx_playSkyard.jpg",
+      "image_url": "",
       "source_urls": "https://www.walkerhill.com/",
       "score_reason": "주요미술관, 서울",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/1b19c5f81480.jpg"
+      "poster": "posters/1b19c5f81480.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-11-25",
@@ -454,12 +266,11 @@ window.OWNEX = {
       "end_date": "2026-11-29",
       "reservation_open_date": "2026-11-19",
       "summary": "메리고라운드",
-      "image_url": "https://www.sac.or.kr/upfile/uploadfile/asa/banner/banner/kr/2026/12/2edc8312d2277cc6de304a180180257c.jpg",
+      "image_url": "",
       "source_urls": "https://www.sac.or.kr/site/main/program/schedule?tab=3",
       "score_reason": "주요미술관, 서울",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/d0b56df1290e.jpg"
+      "poster": "posters/d0b56df1290e.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-12-02",
@@ -472,11 +283,11 @@ window.OWNEX = {
       "end_date": "2027-03-21",
       "reservation_open_date": "2026-11-18",
       "summary": "사진미술관",
-      "image_url": "",
+      "image_url": "https://sema.seoul.go.kr/resources/assets/images/photo-museum-info-1.jpg",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/cc3f7ee030b0.jpg"
+      "poster": "posters/cc3f7ee030b0.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-25",
@@ -489,11 +300,11 @@ window.OWNEX = {
       "end_date": "2027-03-21",
       "reservation_open_date": "2026-11-18",
       "summary": "전시서울시립미술관",
-      "image_url": "",
+      "image_url": "https://sema.seoul.go.kr/resources/assets/images/photo-museum-info-1.jpg",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/dee77aa92ae2.jpg"
+      "poster": "posters/dee77aa92ae2.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-12-06",
@@ -506,11 +317,11 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-11-17",
       "summary": "샤갈, 너머의 여정",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/30/1796021904943_50.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/022402d953f1.jpg"
+      "poster": "posters/022402d953f1.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-20",
@@ -523,79 +334,11 @@ window.OWNEX = {
       "end_date": "2027-03-28",
       "reservation_open_date": "2026-11-17",
       "summary": "레픽 아나돌, 기계 기억: 우주",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/06/1793923927708_79.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/952408d61afd.jpg"
-    },
-    {
-      "collected_date": "2026-11-06",
-      "title": "[통합전시 얼리버드] 샤갈, 너머의 여정 + 레픽 아나돌, 기계 기억 :우주",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-11-24",
-      "end_date": "2027-03-28",
-      "reservation_open_date": "2026-11-17",
-      "summary": "[통합전시 얼리버드] 샤갈, 너머의 여정 + 레픽 아…",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/d5633e29d619.jpg"
-    },
-    {
-      "collected_date": "2026-11-06",
-      "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-11-21",
-      "end_date": "2026-11-21",
-      "reservation_open_date": "2026-11-14",
-      "summary": "서울시립미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "국내선호:백남준, 백남준, 아시아작가:백남준, 주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/e59f99b50df6.jpg"
-    },
-    {
-      "collected_date": "2026-10-30",
-      "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-11-20",
-      "end_date": "2026-11-20",
-      "reservation_open_date": "2026-11-13",
-      "summary": "서울시립미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/b2f868c6d2cf.jpg"
-    },
-    {
-      "collected_date": "2026-11-06",
-      "title": "샤갈, 너머의 여정",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-11-18",
-      "end_date": "2026-11-18",
-      "reservation_open_date": "2026-11-11",
-      "summary": "샤갈, 너머의 여정",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/a71feac66535.jpg"
+      "poster": "posters/952408d61afd.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-20",
@@ -611,8 +354,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/b0edf3874356.jpg"
+      "poster": "posters/b0edf3874356.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -625,11 +368,11 @@ window.OWNEX = {
       "end_date": "2026-11-07",
       "reservation_open_date": "2026-10-31",
       "summary": "[전시 연계 프로그램] 큐레이터와의 커피챗 with …",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/37b5e02fc67d.jpg"
+      "poster": "posters/37b5e02fc67d.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -642,11 +385,11 @@ window.OWNEX = {
       "end_date": "2026-11-08",
       "reservation_open_date": "2026-10-31",
       "summary": "Museum Moments : MÉTAMORPHOSE",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/9e2448847ec0.jpg"
+      "poster": "posters/9e2448847ec0.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -659,11 +402,11 @@ window.OWNEX = {
       "end_date": "2027-09-19",
       "reservation_open_date": "2026-10-27",
       "summary": "어린이박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/5f3515340317.jpg"
+      "poster": "posters/5f3515340317.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-20",
@@ -679,8 +422,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/4f8a9e67ef93.jpg"
+      "poster": "posters/4f8a9e67ef93.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -696,8 +439,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.daelimmuseum.org/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/95dfd70d9030.jpg"
+      "poster": "posters/95dfd70d9030.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -710,11 +453,11 @@ window.OWNEX = {
       "end_date": "2026-11-15",
       "reservation_open_date": "2026-10-20",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/90f4dd332898.jpg"
+      "poster": "posters/90f4dd332898.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-10-14",
@@ -727,11 +470,11 @@ window.OWNEX = {
       "end_date": "2026-10-25",
       "reservation_open_date": "2026-10-17",
       "summary": "Museum Moments : MÉTAMORPHOSE",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/8217c57e4c9d.jpg"
+      "poster": "posters/8217c57e4c9d.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-06",
@@ -744,12 +487,11 @@ window.OWNEX = {
       "end_date": "2026-12-06",
       "reservation_open_date": "2026-10-16",
       "summary": "AS ______ AS POSSIBLE",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/1ae05583700a.jpg"
+      "poster": "posters/1ae05583700a.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-10-14",
@@ -765,8 +507,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "국내선호:유영국, 유영국, 아시아작가:유영국, 추상, 주요미술관, 지정미술관, 교육성제외",
-      "has_art": false,
-      "poster": "posters/9b9ba3d15119.jpg"
+      "poster": "posters/9b9ba3d15119.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -779,11 +521,11 @@ window.OWNEX = {
       "end_date": "2026-12-06",
       "reservation_open_date": "2026-10-14",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/cc876d2afb2e.jpg"
+      "poster": "posters/cc876d2afb2e.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-25",
@@ -799,8 +541,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/aaf8b719b4d2.jpg"
+      "poster": "posters/aaf8b719b4d2.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-30",
@@ -816,8 +558,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/a70b2cf41518.jpg"
+      "poster": "posters/a70b2cf41518.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-14",
@@ -833,25 +575,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/cbd51cefded3.jpg"
-    },
-    {
-      "collected_date": "2026-10-14",
-      "title": "DDP 루프탑투어 2026",
-      "venue": "DDP 동대문디자인플라자",
-      "venue_address": "서울 중구 을지로 281",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.ddp.or.kr/",
-      "start_date": "2026-10-14",
-      "end_date": "2026-10-25",
-      "reservation_open_date": "2026-10-07",
-      "summary": "DDP 루프탑투어 2026",
-      "image_url": "",
-      "source_urls": "https://www.ddp.or.kr/",
-      "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/182279141b39.jpg"
+      "poster": "posters/cbd51cefded3.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-30",
@@ -881,28 +606,11 @@ window.OWNEX = {
       "end_date": "2026-10-02",
       "reservation_open_date": "2026-09-25",
       "summary": "사진미술관",
-      "image_url": "",
+      "image_url": "https://sema.seoul.go.kr/common/imgFileView?thumbYn=N&FILE_ID=1016022",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "국내선호:유영국, 유영국, 아시아작가:유영국, 주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/d7cacd5adb72.jpg"
-    },
-    {
-      "collected_date": "2026-09-08",
-      "title": "미술관에서 진행하는 다양한 교육과 프로그램을 살펴보고, 직접 참여할 수 있습니다.",
-      "venue": "서울시립미술관",
-      "venue_address": "서울 중구 덕수궁길 61 (시청·서소문)",
-      "region_tag": "[서울]",
-      "reservation_url": "https://sema.seoul.go.kr/",
-      "start_date": "2026-10-02",
-      "end_date": "2026-10-02",
-      "reservation_open_date": "2026-09-25",
-      "summary": "서울시립미술관",
-      "image_url": "",
-      "source_urls": "https://sema.seoul.go.kr/",
-      "score_reason": "국내선호:유영국, 유영국, 아시아작가:유영국, 주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/ac0145a9bbfb.jpg"
+      "poster": "posters/d7cacd5adb72.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-30",
@@ -915,28 +623,11 @@ window.OWNEX = {
       "end_date": "2026-09-30",
       "reservation_open_date": "2026-09-23",
       "summary": "MUSEUM MUSIC <음악이 있는 미술관>",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/09/24/1790238128854_75.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/a17932ddc529.jpg"
-    },
-    {
-      "collected_date": "2026-10-14",
-      "title": "⟪정원 프로젝트: 새겨지는 것들⟫ 도슨트",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-09-29",
-      "end_date": "2026-11-29",
-      "reservation_open_date": "2026-09-22",
-      "summary": "⟪정원 프로젝트: 새겨지는 것들⟫ 도슨트",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/8ca87631bfc3.jpg"
+      "poster": "posters/a17932ddc529.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-23",
@@ -949,11 +640,11 @@ window.OWNEX = {
       "end_date": "2026-09-27",
       "reservation_open_date": "2026-09-17",
       "summary": "추석 특집 가족 영화 상영회 : <코다>, <발레리나>",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/09/17/1789628295973_81.jpg",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/5a88043bcf05.jpg"
+      "poster": "posters/5a88043bcf05.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-23",
@@ -1001,11 +692,11 @@ window.OWNEX = {
       "end_date": "2027-03-07",
       "reservation_open_date": "2026-09-15",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1723",
       "source_urls": "https://www.artbava.com/exhibits/에퀴녹스-추분_춘분 | https://craftmuseum.seoul.go.kr/",
       "score_reason": "2곳홍보, 주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/95faefbbd477.jpg"
+      "poster": "posters/95faefbbd477.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-11-24",
@@ -1021,8 +712,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/0d574242a07c.jpg"
+      "poster": "posters/0d574242a07c.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-01",
@@ -1038,8 +729,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/9b3494bb846c.jpg"
+      "poster": "posters/9b3494bb846c.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-14",
@@ -1073,8 +764,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/0dfc6261c875.jpg"
+      "poster": "posters/0dfc6261c875.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-09",
@@ -1107,8 +798,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/0a10da3720cb.jpg"
+      "poster": "posters/0a10da3720cb.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-01",
@@ -1124,8 +815,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/6801e3bc0112.jpg"
+      "poster": "posters/6801e3bc0112.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-10-14",
@@ -1138,11 +829,11 @@ window.OWNEX = {
       "end_date": "2027-03-07",
       "reservation_open_date": "2026-08-30",
       "summary": "정원 프로젝트: 새겨지는 것들",
-      "image_url": "",
+      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/08/27/1787793652930_68.png",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/2732c4057c66.jpg"
+      "poster": "posters/2732c4057c66.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-01",
@@ -1155,12 +846,11 @@ window.OWNEX = {
       "end_date": "2026-12-27",
       "reservation_open_date": "2026-08-29",
       "summary": "리움미술관",
-      "image_url": "https://img2.yna.co.kr/photo/yna/YH/2026/08/31/PYH2026083109660001300_P4.jpg",
+      "image_url": "",
       "source_urls": "https://www.leeum.org/",
       "score_reason": "3곳포털홍보, 국내선호:구정아, 구정아, 아시아작가:구정아, 개인전, 작가작품전, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/099dd604d708.jpg"
+      "poster": "posters/099dd604d708.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-10-30",
@@ -1176,8 +866,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/db5119e9129b.jpg"
+      "poster": "posters/db5119e9129b.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-08",
@@ -1193,8 +883,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/233c5426945d.jpg"
+      "poster": "posters/233c5426945d.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-01",
@@ -1210,8 +900,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://mediahub.seoul.go.kr/archives/2019208",
       "score_reason": "3곳포털홍보, 주요미술관, 화제전시, 주요뉴스, 지정미술관",
-      "has_art": false,
-      "poster": "posters/256846bd32a6.jpg"
+      "poster": "posters/256846bd32a6.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-01",
@@ -1224,29 +914,11 @@ window.OWNEX = {
       "end_date": "2027-02-28",
       "reservation_open_date": "2026-08-25",
       "summary": "아모레퍼시픽미술관",
-      "image_url": "https://img7.yna.co.kr/etc/inner/KR/2026/09/07/AKR20260907158500005_04_i_P4.jpg",
+      "image_url": "",
       "source_urls": "https://www.apma.amorepacific.com/",
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/d3d5464b1ce4.jpg"
-    },
-    {
-      "collected_date": "2026-09-08",
-      "title": "《큐비스트: 시각의 혁신가들》 도슨트 투어",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-09-01",
-      "end_date": "2026-10-04",
-      "reservation_open_date": "2026-08-25",
-      "summary": "《큐비스트: 시각의 혁신가들》 도슨트 투어",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "큐비스트, 미술사가치, 주요미술관, 가볼만함, 지정미술관",
-      "has_art": false,
-      "poster": "posters/6f1e170bfe81.jpg"
+      "poster": "posters/d3d5464b1ce4.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-11-06",
@@ -1259,11 +931,11 @@ window.OWNEX = {
       "end_date": "2027-02-14",
       "reservation_open_date": "2026-08-20",
       "summary": "서울시립미술관",
-      "image_url": "",
+      "image_url": "https://sema.seoul.go.kr/resources/assets/images/photo-museum-info-1.jpg",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/fd3e853e3557.jpg"
+      "poster": "posters/fd3e853e3557.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-01",
@@ -1330,12 +1002,11 @@ window.OWNEX = {
       "end_date": "2026-10-18",
       "reservation_open_date": "2026-08-17",
       "summary": "박서보: 변하는 변하지 않는",
-      "image_url": "https://www.kukjegallery.com/upload/promotion/4198d35cea8e4b69b5d4680d2a898541_thumb_1580x2000.jpg",
+      "image_url": "",
       "source_urls": "https://www.kukjegallery.com/",
       "score_reason": "3곳포털홍보, 국내선호:박서보, 박서보, 아시아작가:박서보, 단색화, 작가작품전, 주요미술관, 화제전시, 가볼만함, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/1a7d9f8a8b46.jpg"
+      "poster": "posters/1a7d9f8a8b46.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-02",
@@ -1348,11 +1019,11 @@ window.OWNEX = {
       "end_date": "2026-11-08",
       "reservation_open_date": "2026-08-13",
       "summary": "서서울미술관",
-      "image_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/08/31004942/20260830154941-20260830_154941.jpg",
+      "image_url": "https://sema.seoul.go.kr/common/imgFileView?thumbYn=N&FILE_ID=1018843",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "시각자료, 대표작품, 2곳홍보, 동시대, 작가작품전, 주요미술관, 화제전시, 지정미술관",
       "has_art": true,
-      "letterbox": false,
+      "letterbox": true,
       "poster": "posters/1673f8139b1f.jpg"
     },
     {
@@ -1384,12 +1055,11 @@ window.OWNEX = {
       "end_date": "2026-10-31",
       "reservation_open_date": "2026-07-25",
       "summary": "르네상스",
-      "image_url": "https://design-plus.storage.googleapis.com/wp-content/uploads/2026/07/24111307/20260724021306-20260724_021306-832x561.jpg",
+      "image_url": "",
       "source_urls": "https://gaudiseoul.com/",
       "score_reason": "3곳포털홍보, 세계인기:가우디, 가우디, 르네상스, 미술사가치, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/49ce0c8acc7b.jpg"
+      "poster": "posters/49ce0c8acc7b.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-02",
@@ -1402,12 +1072,11 @@ window.OWNEX = {
       "end_date": "2026-10-04",
       "reservation_open_date": "2026-07-24",
       "summary": "함양아: 정의되지 않은 파노라마",
-      "image_url": "https://image.fnnews.com/resource/media/image/2026/08/10/202608101833210058_l.jpg",
+      "image_url": "https://artsonje.org/wp-content/uploads/2026/08/20260828_033228.jpg",
       "source_urls": "https://www.artsonje.org/",
       "score_reason": "시각자료, 2곳홍보, 근현대, 작가작품전, 주요미술관, 화제전시, 주요뉴스, 서울",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/99efce9ff693.jpg"
+      "poster": "posters/99efce9ff693.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-01",
@@ -1420,12 +1089,11 @@ window.OWNEX = {
       "end_date": "2026-11-03",
       "reservation_open_date": "2026-07-15",
       "summary": "현대미술",
-      "image_url": "https://upload.wikimedia.org/wikipedia/en/7/77/Girl_with_balloon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_url": "",
       "source_urls": "https://korean.visitseoul.net/exhibition/BANKSY-still-here/KOPx0x7wx",
       "score_reason": "3곳포털홍보, 세계인기:뱅크시, 국내선호:뱅크시, 뱅크시, 현대미술, 미술사가치, 주요미술관, 화제전시, 가볼만함, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/be8cb790b126.jpg"
+      "poster": "posters/be8cb790b126.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-01",
@@ -1438,12 +1106,11 @@ window.OWNEX = {
       "end_date": "2026-10-04",
       "reservation_open_date": "2026-05-28",
       "summary": "큐비스트: 시각의 혁신가들",
-      "image_url": "https://upload.wikimedia.org/wikipedia/en/1/1c/Pablo_Picasso%2C_1910%2C_Girl_with_a_Mandolin_%28Fanny_Tellier%29%2C_oil_on_canvas%2C_100.3_x_73.6_cm%2C_Museum_of_Modern_Art_New_York..jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "image_url": "",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "큐비스트, 주요미술관, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/865151bf8c7f.jpg"
+      "poster": "posters/865151bf8c7f.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-01",
@@ -1456,10 +1123,11 @@ window.OWNEX = {
       "end_date": "2026-10-24",
       "reservation_open_date": "2026-05-28",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1967",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
+      "has_art": true,
+      "letterbox": true,
       "poster": "posters/351107469824.jpg"
     },
     {
@@ -1473,12 +1141,11 @@ window.OWNEX = {
       "end_date": "2026-10-25",
       "reservation_open_date": "2026-05-12",
       "summary": "추상 서울시립미술관",
-      "image_url": "https://img.etoday.co.kr/pto_db/2026/08/20260826104110_2378468_1200_927.jpg",
+      "image_url": "",
       "source_urls": "https://sema.seoul.go.kr/",
       "score_reason": "3곳포털홍보, 국내선호:유영국, 유영국, 아시아작가:유영국, 추상, 작가작품전, 주요미술관, 화제전시, 주요뉴스, 지정미술관",
-      "has_art": true,
-      "letterbox": false,
-      "poster": "posters/27eee08a553e.jpg"
+      "poster": "posters/27eee08a553e.jpg",
+      "has_art": true
     },
     {
       "collected_date": "2026-09-08",
@@ -1491,10 +1158,11 @@ window.OWNEX = {
       "end_date": "2027-08-29",
       "reservation_open_date": "2026-04-21",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1900",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
+      "has_art": true,
+      "letterbox": true,
       "poster": "posters/6e1618594e17.jpg"
     },
     {
@@ -1511,8 +1179,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
-      "poster": "posters/714f9b024d24.jpg"
+      "poster": "posters/714f9b024d24.jpg",
+      "has_art": false
     },
     {
       "collected_date": "2026-09-01",
@@ -1525,10 +1193,11 @@ window.OWNEX = {
       "end_date": "2026-12-31",
       "reservation_open_date": "2025-06-20",
       "summary": "서울공예박물관",
-      "image_url": "",
+      "image_url": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1722",
       "source_urls": "https://craftmuseum.seoul.go.kr/",
       "score_reason": "주요미술관, 지정미술관",
-      "has_art": false,
+      "has_art": true,
+      "letterbox": true,
       "poster": "posters/3c13cdb23009.jpg"
     },
     {
@@ -1545,8 +1214,8 @@ window.OWNEX = {
       "image_url": "",
       "source_urls": "https://www.walkerhill.com/",
       "score_reason": "주요미술관, 서울",
-      "has_art": false,
-      "poster": "posters/8084b2b998b4.jpg"
+      "poster": "posters/8084b2b998b4.jpg",
+      "has_art": false
     }
   ],
   "email": [
@@ -1582,36 +1251,6 @@ window.OWNEX = {
     },
     {
       "collected_date": "2027-01-02",
-      "title": "Young Explorers : 꼬꼬댁 샤갈",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-09",
-      "reservation_open_date": "2027-01-02",
-      "summary": "Young Explorers : 꼬꼬댁 샤갈",
-      "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "《샤갈, 너머의 여정》 도슨트",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-31",
-      "reservation_open_date": "2026-11-24",
-      "summary": "《샤갈, 너머의 여정》 도슨트",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
-    },
-    {
-      "collected_date": "2027-01-02",
       "title": "샤갈, 너머의 여정",
       "venue": "퐁피두센터 한화",
       "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
@@ -1622,21 +1261,6 @@ window.OWNEX = {
       "reservation_open_date": "2026-11-17",
       "summary": "샤갈, 너머의 여정",
       "image_url": "https://www.centrepompidou-hanwha.kr/upload/notice/notice/2026/12/11/1796973476769_71.jpg",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "키즈 도슨트: 봉주르, 샤갈!",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2027-01-09",
-      "end_date": "2027-02-21",
-      "reservation_open_date": "2027-01-02",
-      "summary": "키즈 도슨트: 봉주르, 샤갈!",
-      "image_url": "",
       "source_urls": "https://www.centrepompidou-hanwha.kr/",
       "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
@@ -1711,21 +1335,6 @@ window.OWNEX = {
       "end_date": "2027-01-29",
       "reservation_open_date": "2026-10-13",
       "summary": "The Longest Beginning",
-      "image_url": "",
-      "source_urls": "https://www.ddp.or.kr/",
-      "score_reason": "주요미술관, 지정미술관"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "[DDP in situ 2026] 여유",
-      "venue": "DDP 동대문디자인플라자",
-      "venue_address": "서울 중구 을지로 281",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.ddp.or.kr/",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "reservation_open_date": "2026-12-24",
-      "summary": "[DDP in situ 2026] 여유",
       "image_url": "",
       "source_urls": "https://www.ddp.or.kr/",
       "score_reason": "주요미술관, 지정미술관"
@@ -1836,21 +1445,6 @@ window.OWNEX = {
       "image_url": "https://img7.yna.co.kr/etc/inner/KR/2026/09/07/AKR20260907158500005_04_i_P4.jpg",
       "source_urls": "https://www.apma.amorepacific.com/",
       "score_reason": "3곳포털홍보, 세계인기:솔 르윗, 솔 르윗, 근현대, 주요미술관, 화제전시, 가볼만함, 주요뉴스, 지정미술관"
-    },
-    {
-      "collected_date": "2027-01-02",
-      "title": "《샤갈, 너머의 여정》 도슨트",
-      "venue": "퐁피두센터 한화",
-      "venue_address": "서울 영등포구 63로 50 여의도 63빌딩",
-      "region_tag": "[서울]",
-      "reservation_url": "https://www.centrepompidou-hanwha.kr/",
-      "start_date": "2026-12-01",
-      "end_date": "2027-01-31",
-      "reservation_open_date": "2026-11-24",
-      "summary": "《샤갈, 너머의 여정》 도슨트",
-      "image_url": "",
-      "source_urls": "https://www.centrepompidou-hanwha.kr/",
-      "score_reason": "세계인기:샤갈, 샤갈, 주요미술관, 가볼만함, 지정미술관"
     },
     {
       "collected_date": "2027-01-02",
