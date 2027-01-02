@@ -152,12 +152,107 @@ OFFICIAL_SHOWS = (
     {
         "keys": ("안동별궁", "시간의 겹"),
         "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/184",
-        "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1900",
+        "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1901",
     },
     {
         "keys": ("나전장의 도안실",),
         "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/190",
         "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1967",
+    },
+    {
+        "keys": ("샤갈, 너머의 여정", "Chagall, Ever Crossing"),
+        "page": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=174",
+        "image": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/11/1794395575231_64.jpg",
+    },
+    {
+        "keys": ("레픽 아나돌", "기계 기억: 우주", "Machine Memoirs"),
+        "page": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=186",
+        "image": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/11/16/1794815620829_24.jpg",
+    },
+    {
+        "keys": ("정원 프로젝트", "새겨지는 것들"),
+        "page": "https://www.centrepompidou-hanwha.kr/exhibition/detail?seq=131",
+        "image": "https://www.centrepompidou-hanwha.kr/upload/exhibition/2026/08/18/1787037076869_79.jpg",
+    },
+    {
+        "keys": ("눈을 감으면",),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1616117",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1041348",
+    },
+    {
+        "keys": ("사운드는 언제나 살아있다", "Sound Always Alive"),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1597141",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1036455",
+    },
+    {
+        "keys": ("확산의 물결", "Waves of Diffusion"),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607817",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1036112",
+    },
+    {
+        "keys": ("요모조모 이슬기",),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1596752",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1036637",
+    },
+    {
+        "keys": ("관조―추상", "관조-추상", "송수련컬렉션"),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1607616",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1039864",
+    },
+    {
+        "keys": ("에퀴녹스", "추분_춘분"),
+        "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/194",
+        "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=1979",
+    },
+    {
+        "keys": ("나무의 비밀", "소목장세미"),
+        "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/199",
+        "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=2017",
+    },
+    {
+        "keys": ("Souvenirs", "장소의 기억들", "쇼윈도 #7"),
+        "page": "https://craftmuseum.seoul.go.kr/exhibit/plan/view/207",
+        "image": "https://craftmuseum.seoul.go.kr/common/exhibition/filedown?idx=2173",
+    },
+    {
+        "keys": ("웨인 티보", "The Order of Things"),
+        "page": "https://www.gncmedia.com/ko/exhibition/%EC%9B%A8%EC%9D%B8-%ED%8B%B0%EB%B3%B4-%EC%A0%84-the-order-of-things",
+        "image": "https://www.gncmedia.com/ko/exhibition/download/19832/poster.jpg",
+    },
+    {
+        "keys": ("The Longest Beginning", "가장 긴, 시작"),
+        "page": "http://www.ddp.or.kr/index.html?act=view&bbsno=624",
+        "image": "http://www.ddp.or.kr/var/filemanager/userfiles/261110_01_01.jpg",
+    },
+    {
+        "keys": ("DDP in situ",),
+        "page": "http://www.ddp.or.kr/index.html?act=view&bbsno=623",
+        "image": "http://www.ddp.or.kr/var/filemanager/userfiles/261106_04_01.jpg",
+    },
+    {
+        "keys": ("최형길", "Dream of a Life"),
+        "page": "https://www.koreaartnews.com/",
+        "image": "https://koreaartnews.cdn.presscon.ai/prod/125/images/20261125/1795610709460_352686612.jpg",
+    },
+    {
+        "keys": ("취향가옥", "The Collectors", "WHAT'S ON", "슬로우 아트 데이"),
+        "page": "https://www.daelimmuseum.org/",
+        "image": "https://misulang.com/photo/poster/c0d57139f7_3cb5845e7b.jpg",
+    },
+    {
+        "keys": ("빛과 유령의 항로", "Screening Series"),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1611868",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1037785",
+    },
+    {
+        "keys": ("셰자드 다우드", "미래의 기억", "Shezad Dawood"),
+        "page": "https://sema.seoul.go.kr/kr/whatson/exhibition/detail?exNo=1611868",
+        "image": "https://sema.seoul.go.kr/common/imgFileView?FILE_ID=1037169",
+    },
+    {
+        "keys": ("서울미디어시티비엔날레", "미디어시티비엔날레"),
+        "page": "https://www.mediacityseoul.kr/ko/today",
+        "image": "https://www.mediacityseoul.kr/media/pages/yesterday/projects/2026-2/10993c2623-1794538241/to-1-1000x.jpg",
     },
 )
 
@@ -207,9 +302,11 @@ def art_hash(data: bytes) -> str:
     return hashlib.sha1(data).hexdigest()
 
 
-def take_unique_art(data: bytes | None) -> bytes | None:
+def take_unique_art(data: bytes | None, *, allow_reuse: bool = False) -> bytes | None:
     if not data:
         return None
+    if allow_reuse:
+        return data
     digest = art_hash(data)
     if digest in _used_hashes:
         return None

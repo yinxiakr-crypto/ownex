@@ -7,6 +7,7 @@ from pathlib import Path
 from util.config_loader import load_config, load_env_file
 from util.google_calendar import calendar_for_web
 from util.logger import get_logger
+from util.normalize import collapse_shows
 from util.storage_csv import FIELDS, load_all_rows
 from util.mail_list import load_mail_list, save_mail_list
 from util.email_report import _side_program
@@ -115,18 +116,25 @@ def write_web_data(
             return (0, title)
         return (1, title)
 
-    art_flags = _existing_art_flags()
     for row in sorted(rows, key=_art_order):
         item = dict(row)
         item["poster"] = ensure_poster(item, fetch_missing=fetch_missing, force=force_posters)
-        if "has_art" not in item:
-            item["has_art"] = art_flags.get(item.get("title") or "", bool(item.get("image_url")))
+        poster_path = ROOT / "web" / (item.get("poster") or "")
+        real_poster = False
+        if poster_path.exists() and poster_path.stat().st_size > 2000:
+            try:
+                from util.web_posters import is_designed_poster
+
+                real_poster = not is_designed_poster(poster_path.read_bytes())
+            except OSError:
+                real_poster = False
+        item["has_art"] = bool(item.get("has_art")) or real_poster
         exhibitions.append(item)
     exhibitions.sort(key=lambda item: (item.get("start_date") or "", item.get("title") or ""), reverse=True)
     payload = {
         "exhibitions": exhibitions,
-        "email": [_slim(row) for row in (email_rows or [])],
-        "calendar": [_slim(row) for row in (calendar_rows or [])],
+        "email": [_slim(row) for row in collapse_shows(email_rows or [])],
+        "calendar": [_slim(row) for row in collapse_shows(calendar_rows or [])],
         "google": calendar_for_web(calendar_name) if refresh_google else _existing_google(),
         "mail": {
             "notify": (os.getenv("GMAIL_ADDRESS") or "").strip(),

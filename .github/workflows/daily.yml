@@ -12,6 +12,9 @@ defaults:
   run:
     working-directory: daily
 
+permissions:
+  contents: write
+
 jobs:
   send:
     runs-on: ubuntu-latest
@@ -24,7 +27,9 @@ jobs:
       - name: Korean fonts
         run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk
       - name: Install
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
       - name: Restore secrets
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
@@ -43,8 +48,27 @@ jobs:
       - name: Send mail and calendar
         env:
           TZ: Asia/Seoul
-          OWNEX_SKIP_BROWSER: "1"
-          OWNEX_SKIP_WEB: "1"
           OWNEX_CLOUD: "1"
-          CI: "true"
         run: python run.py
+      - name: Publish homepage
+        working-directory: .
+        run: |
+          if [ -f daily/web/data.js ]; then
+            cp daily/web/data.js data.js
+          fi
+          if [ -d daily/web/posters ]; then
+            mkdir -p posters
+            cp -R daily/web/posters/. posters/
+          fi
+          if [ -f daily/web/build.json ]; then
+            cp daily/web/build.json build.json
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.js posters build.json daily/data
+          if git diff --cached --quiet; then
+            echo "Homepage already up to date."
+          else
+            git commit -m "Refresh Ownex homepage from the morning exhibition list."
+            git push
+          fi

@@ -1079,6 +1079,94 @@
     return true;
   }
 
+  function spanDays(row) {
+    const start = (row && row.start_date) || "";
+    const end = (row && (row.end_date || row.start_date)) || "";
+    if (!start || !end) return 0;
+    return Math.max(0, Math.round((Date.parse(end) - Date.parse(start)) / 86400000));
+  }
+
+  function venueKey(row) {
+    return String((row && row.venue) || "").replace(/\s+/g, "").toLowerCase();
+  }
+
+  function titleKey(title) {
+    return String(title || "").replace(/[《》〈〉「」『』\[\]\(\)【】\s,.:：·\-_/]+/g, "").toLowerCase();
+  }
+
+  function isSideShow(title) {
+    const text = String(title || "").toLowerCase();
+    return ["도슨트", "키즈", "young explorers", "교육", "특강", "전시 연계", "연계 프로그램"].some((word) => text.indexOf(word) >= 0);
+  }
+
+  function datesOverlap(left, right) {
+    const startA = (left && left.start_date) || "";
+    const endA = (left && (left.end_date || left.start_date)) || "";
+    const startB = (right && right.start_date) || "";
+    const endB = (right && (right.end_date || right.start_date)) || "";
+    return Boolean(startA && startB && startA <= endB && startB <= endA);
+  }
+
+  function sameVenue(left, right) {
+    const a = venueKey(left);
+    const b = venueKey(right);
+    return Boolean(a && b && (a === b || a.indexOf(b) >= 0 || b.indexOf(a) >= 0));
+  }
+
+  function sameShow(left, right) {
+    if (!sameVenue(left, right)) return false;
+    const leftKey = titleKey(left && left.title);
+    const rightKey = titleKey(right && right.title);
+    if (!leftKey || !rightKey) return false;
+    if (leftKey === rightKey) {
+      if (datesOverlap(left, right)) return true;
+      return Math.min(spanDays(left), spanDays(right)) <= 1 && Math.max(spanDays(left), spanDays(right)) >= 7;
+    }
+    const leftPackage = String(left.title || "").indexOf("+") >= 0 && /통합|얼리버드|패키지/.test(String(left.title || ""));
+    const rightPackage = String(right.title || "").indexOf("+") >= 0 && /통합|얼리버드|패키지/.test(String(right.title || ""));
+    if (leftPackage || rightPackage) return false;
+    if (Math.min(leftKey.length, rightKey.length) >= 6 && (leftKey.indexOf(rightKey) >= 0 || rightKey.indexOf(leftKey) >= 0)) {
+      return datesOverlap(left, right);
+    }
+    if (isSideShow(left && left.title) !== isSideShow(right && right.title) && datesOverlap(left, right)) {
+      const main = isSideShow(left.title) ? right : left;
+      const side = isSideShow(left.title) ? left : right;
+      const mainKey = titleKey(main.title);
+      const sideKey = titleKey(side.title);
+      if (mainKey && (sideKey.indexOf(mainKey) >= 0 || mainKey.indexOf(sideKey) >= 0)) return true;
+      const tokens = String(main.title || "").match(/[가-힣]{2,}|[A-Za-z]{3,}/g) || [];
+      return tokens.some((tok) => String(side.title || "").indexOf(tok) >= 0 && ["도슨트", "키즈", "전시", "프로그램", "특강"].indexOf(tok) < 0);
+    }
+    return false;
+  }
+
+  function betterShow(left, right) {
+    if (isSideShow(left.title) !== isSideShow(right.title)) return isSideShow(left.title) ? right : left;
+    const leftPackage = String(left.title || "").indexOf("+") >= 0 && /통합|얼리버드|패키지/.test(String(left.title || ""));
+    const rightPackage = String(right.title || "").indexOf("+") >= 0 && /통합|얼리버드|패키지/.test(String(right.title || ""));
+    if (leftPackage !== rightPackage) return leftPackage ? right : left;
+    const leftMessy = /20\d{2}[./-]\d{1,2}/.test(String(left.title || "")) || String(left.title || "").indexOf("전시서울") >= 0 || String(left.title || "").length > 48;
+    const rightMessy = /20\d{2}[./-]\d{1,2}/.test(String(right.title || "")) || String(right.title || "").indexOf("전시서울") >= 0 || String(right.title || "").length > 48;
+    if (leftMessy !== rightMessy) return leftMessy ? right : left;
+    if (spanDays(left) !== spanDays(right)) return spanDays(left) > spanDays(right) ? left : right;
+    if (Boolean(left.poster) !== Boolean(right.poster)) return left.poster ? left : right;
+    return left;
+  }
+
+  function collapseShows(rows) {
+    const kept = [];
+    (rows || []).forEach((row) => {
+      const index = kept.findIndex((have) => sameShow(have, row));
+      if (index < 0) kept.push(row);
+      else kept[index] = betterShow(kept[index], row);
+    });
+    return kept.filter((row) => {
+      const title = String(row.title || "");
+      if (title.indexOf("+") < 0 || !/통합|얼리버드|패키지/.test(title)) return true;
+      return !kept.some((other) => other !== row && sameVenue(row, other) && titleKey(other.title) && titleKey(title).indexOf(titleKey(other.title)) >= 0);
+    });
+  }
+
   function events() {
     const byId = {};
     (data.exhibitions || []).forEach((row) => {
@@ -1089,7 +1177,7 @@
       const have = byId[id];
       if (!have || (next.poster && !have.poster)) byId[id] = next;
     });
-    return Object.keys(byId).map((id) => byId[id]);
+    return collapseShows(Object.keys(byId).map((id) => byId[id]));
   }
 
   function itemId(row) {
@@ -1988,7 +2076,7 @@
     });
   }
 
-  const ASSET_VER = "20261124a";
+  const ASSET_VER = "20270102c";
 
   function assetUrl(src) {
     const value = String(src || "");
@@ -2009,7 +2097,7 @@
 
   function isOfficialPoster(row) {
     const url = String((row && row.image_url) || "");
-    return Boolean(row && row.letterbox) || /filedown|craftmuseum\.seoul/i.test(url);
+    return Boolean(row && row.letterbox) || /filedown|craftmuseum\.seoul|imgFileView|centrepompidou-hanwha|gncmedia|ddp\.or\.kr|daelimmuseum|misulang|mediacityseoul|presscon/i.test(url);
   }
 
   function designedCover(row, className) {

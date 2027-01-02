@@ -229,6 +229,204 @@ def clean_text(text: str) -> str:
     return re.sub(r"\s+", " ", (text or "")).strip()
 
 
+SIDE_SHOW_WORDS = (
+    "도슨트",
+    "키즈",
+    "young explorers",
+    "교육",
+    "특강",
+    "전시 연계",
+    "연계 프로그램",
+    "워크숍",
+    "워크샵",
+)
+SIDE_STOPWORDS = {
+    "도슨트",
+    "키즈",
+    "전시",
+    "프로그램",
+    "특강",
+    "정규",
+    "투어",
+    "young",
+    "explorers",
+    "교육",
+    "연계",
+    "워크숍",
+    "워크샵",
+}
+
+
+def venue_key(row: dict) -> str:
+    venue = clean_text(row.get("venue") or "")
+    return re.sub(r"\s+", "", venue).lower()
+
+
+def title_key(title: str) -> str:
+    text = clean_text(title)
+    text = re.sub(r"[《》〈〉「」『』\[\]\(\)【】]", "", text)
+    return re.sub(r"[\s,.:：·\-_/]+", "", text).lower()
+
+
+def is_side_show(title: str) -> bool:
+    text = (title or "").lower()
+    return any(word in text for word in SIDE_SHOW_WORDS)
+
+
+def _span_days(row: dict) -> int:
+    start, end = exhibition_span(row)
+    if not start:
+        return 0
+    show_end = end or start
+    return max(0, (show_end - start).days)
+
+
+def _same_venue(left: dict, right: dict) -> bool:
+    a, b = venue_key(left), venue_key(right)
+    if not a or not b:
+        return False
+    return a == b or a in b or b in a
+
+
+def _dates_overlap_rows(left: dict, right: dict) -> bool:
+    start_a, end_a = exhibition_span(left)
+    start_b, end_b = exhibition_span(right)
+    if not start_a or not start_b:
+        return False
+    return overlaps(start_a, end_a or start_a, start_b, end_b or start_b)
+
+
+def _same_title_dates(left: dict, right: dict) -> bool:
+    if _dates_overlap_rows(left, right):
+        return True
+    short, long = sorted((_span_days(left), _span_days(right)))
+    return short <= 1 and long >= 7
+
+
+def _title_tokens(title: str) -> set[str]:
+    parts = re.findall(r"[가-힣]{2,}|[A-Za-z]{3,}", title or "")
+    return {part.lower() for part in parts if part.lower() not in SIDE_STOPWORDS}
+
+
+def _related_side_show(left: dict, right: dict) -> bool:
+    left_title = left.get("title") or ""
+    right_title = right.get("title") or ""
+    if is_side_show(left_title) == is_side_show(right_title):
+        return False
+    main, side = (right, left) if is_side_show(left_title) else (left, right)
+    main_key = title_key(main.get("title") or "")
+    side_key = title_key(side.get("title") or "")
+    if main_key and (main_key in side_key or side_key in main_key):
+        return True
+    shared = _title_tokens(main.get("title") or "") & _title_tokens(side.get("title") or "")
+    return bool(shared)
+
+
+def same_exhibition(left: dict, right: dict) -> bool:
+    if not _same_venue(left, right):
+        return False
+    left_key = title_key(left.get("title") or "")
+    right_key = title_key(right.get("title") or "")
+    if not left_key or not right_key:
+        return False
+    if left_key == right_key:
+        return _same_title_dates(left, right)
+    if _package_show(left.get("title") or "") or _package_show(right.get("title") or ""):
+        return False
+    if min(len(left_key), len(right_key)) >= 6 and (left_key in right_key or right_key in left_key):
+        return _dates_overlap_rows(left, right) or _same_title_dates(left, right)
+    if _related_side_show(left, right) and _dates_overlap_rows(left, right):
+        return True
+    return False
+
+
+def _better_show(current: dict, incoming: dict) -> dict:
+    current_side = is_side_show(current.get("title") or "")
+    incoming_side = is_side_show(incoming.get("title") or "")
+    current_package = _package_show(current.get("title") or "")
+    incoming_package = _package_show(incoming.get("title") or "")
+    if current_side != incoming_side:
+        winner, other = (incoming, current) if current_side else (current, incoming)
+    elif current_package != incoming_package:
+        winner, other = (incoming, current) if current_package else (current, incoming)
+    elif _messy_title(current.get("title") or "") != _messy_title(incoming.get("title") or ""):
+        winner, other = (incoming, current) if _messy_title(current.get("title") or "") else (current, incoming)
+    elif _span_days(incoming) != _span_days(current):
+        winner, other = (incoming, current) if _span_days(incoming) > _span_days(current) else (current, incoming)
+    elif bool(incoming.get("image_url")) != bool(current.get("image_url")):
+        winner, other = (incoming, current) if incoming.get("image_url") else (current, incoming)
+    else:
+        winner, other = current, incoming
+    merged = dict(winner)
+    for field in ("venue", "venue_address", "image_url", "summary", "region_tag", "reservation_url", "source_urls", "poster"):
+        if not merged.get(field) and other.get(field):
+            merged[field] = other[field]
+    if other.get("image_bytes") and not merged.get("image_bytes"):
+        merged["image_bytes"] = other["image_bytes"]
+    if other.get("has_visual") or other.get("has_art"):
+        merged["has_visual"] = merged.get("has_visual") or other.get("has_visual")
+        merged["has_art"] = merged.get("has_art") or other.get("has_art")
+    return merged
+
+
+def _package_show(title: str) -> bool:
+    text = title or ""
+    return "+" in text and any(word in text for word in ("통합", "얼리버드", "패키지"))
+
+
+def _messy_title(title: str) -> bool:
+    text = title or ""
+    return bool(re.search(r"20\d{2}[./-]\d{1,2}", text)) or "전시서울" in text or len(text) > 48
+
+
+def collapse_shows(rows: list[dict]) -> list[dict]:
+    items = [dict(row) for row in rows if clean_text(row.get("title") or "")]
+    parent = list(range(len(items)))
+
+    def find(index: int) -> int:
+        while parent[index] != index:
+            parent[index] = parent[parent[index]]
+            index = parent[index]
+        return index
+
+    def union(left: int, right: int) -> None:
+        root_left, root_right = find(left), find(right)
+        if root_left != root_right:
+            parent[root_right] = root_left
+
+    for i in range(len(items)):
+        for j in range(i + 1, len(items)):
+            if same_exhibition(items[i], items[j]):
+                union(i, j)
+
+    grouped: dict[int, list[dict]] = {}
+    for index, item in enumerate(items):
+        grouped.setdefault(find(index), []).append(item)
+
+    collapsed = []
+    for group in grouped.values():
+        chosen = group[0]
+        for item in group[1:]:
+            chosen = _better_show(chosen, item)
+        collapsed.append(chosen)
+
+    kept = []
+    for row in collapsed:
+        if _package_show(row.get("title") or ""):
+            covered = any(
+                other is not row
+                and _same_venue(row, other)
+                and not _package_show(other.get("title") or "")
+                and title_key(other.get("title") or "")
+                and title_key(other.get("title") or "") in title_key(row.get("title") or "")
+                for other in collapsed
+            )
+            if covered:
+                continue
+        kept.append(row)
+    return kept
+
+
 def clip_summary(text: str, limit: int = 30) -> str:
     text = clean_text(text)
     if len(text) <= limit:

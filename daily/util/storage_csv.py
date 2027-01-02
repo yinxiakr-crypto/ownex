@@ -6,6 +6,7 @@ from datetime import date
 from pathlib import Path
 
 from util.logger import get_logger
+from util.normalize import collapse_shows
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
@@ -40,6 +41,14 @@ def _key(row: dict) -> tuple[str, str, str, str]:
         (row.get("start_date") or "").strip(),
         (row.get("end_date") or "").strip(),
     )
+
+
+def is_garbled_text(text: str) -> bool:
+    return "\ufffd" in (text or "")
+
+
+def is_garbled_row(row: dict) -> bool:
+    return any(is_garbled_text(row.get(field) or "") for field in ("title", "venue", "venue_address", "summary"))
 
 
 def _year_of(row: dict, fallback: int) -> int:
@@ -110,11 +119,14 @@ def load_all_rows() -> list[dict]:
     rows: list[dict] = []
     for path in _iter_csv_paths():
         for row in _read_rows(path):
+            if is_garbled_row(row):
+                continue
             item_key = _key(row)
             if item_key in seen:
                 continue
             seen.add(item_key)
             rows.append({field: row.get(field) or "" for field in FIELDS})
+    rows = collapse_shows(rows)
     rows.sort(key=lambda item: (item.get("start_date") or "", item.get("title") or ""), reverse=True)
     return rows
 

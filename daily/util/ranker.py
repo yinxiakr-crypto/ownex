@@ -6,7 +6,7 @@ from urllib.parse import urlparse
 
 from util.config_loader import csv_list
 from util.logger import get_logger
-from util.normalize import clean_text
+from util.normalize import clean_text, collapse_shows
 
 LOGGER = get_logger()
 
@@ -75,7 +75,7 @@ def merge_items(items: list[dict]) -> list[dict]:
         for field in ("venue", "venue_address", "image_url", "summary", "start_date", "end_date", "raw_text"):
             if not current.get(field) and item.get(field):
                 current[field] = item[field]
-    return list(grouped.values())
+    return collapse_shows(list(grouped.values()))
 
 
 def _portal_count(item: dict) -> int:
