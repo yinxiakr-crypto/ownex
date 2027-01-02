@@ -116,12 +116,11 @@ def write_web_data(
             return (0, title)
         return (1, title)
 
-    art_flags = _existing_art_flags()
     for row in sorted(rows, key=_art_order):
         item = dict(row)
         item["poster"] = ensure_poster(item, fetch_missing=fetch_missing, force=force_posters)
         if "has_art" not in item:
-            item["has_art"] = art_flags.get(item.get("title") or "", bool(item.get("image_url")))
+            item["has_art"] = bool(item.get("image_url"))
         exhibitions.append(item)
     exhibitions.sort(key=lambda item: (item.get("start_date") or "", item.get("title") or ""), reverse=True)
     payload = {

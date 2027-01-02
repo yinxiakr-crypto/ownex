@@ -2076,7 +2076,7 @@
     });
   }
 
-  const ASSET_VER = "20270102a";
+  const ASSET_VER = "20270102b";
 
   function assetUrl(src) {
     const value = String(src || "");

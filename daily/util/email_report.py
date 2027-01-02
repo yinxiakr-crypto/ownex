@@ -230,6 +230,10 @@ def _url_score(url: str) -> int:
         return -100
     if any(hint in low for hint in PORTRAIT_HINTS):
         return -100
+    if "photo-museum-info" in low:
+        return -100
+    if "centrepompidou-hanwha.kr" in low and "/notice/" in low:
+        return -100
     score = 0
     if any(hint in low for hint in POSTER_HINTS):
         score += 12
@@ -610,10 +614,11 @@ def find_representative_art(row: dict) -> tuple[str, bytes | None]:
         url, data = find_visual(row)
         if data:
             return url, data
-    if not _side_program(title) and (row.get("image_url") or "").startswith("http"):
-        loaded = _download_picture(row["image_url"])
+    image_url = (row.get("image_url") or "").strip()
+    if not _side_program(title) and image_url.startswith("http") and _url_score(image_url) > 0:
+        loaded = _download_picture(image_url)
         if loaded:
-            return row["image_url"], loaded[0]
+            return image_url, loaded[0]
     return "", None
 
 

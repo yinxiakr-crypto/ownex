@@ -61,8 +61,8 @@ def _designed_title(title: str) -> str:
         return marked.group(1).strip()
     clean = raw.replace("〈", "").replace("〉", "").replace("《", "").replace("》", "")
     clean = re.sub(r"\s+", " ", clean).strip()
-    if len(clean) > 80:
-        return clean[:78].rstrip() + "…"
+    if len(clean) > 52:
+        return clean[:50].rstrip() + "…"
     return clean or "OWNEX"
 
 
@@ -190,8 +190,8 @@ def _designed_canvas(title: str) -> Image.Image:
     lines = _wrap_title(draw, clean, title_font, max_w, 6)
     line_h = 72
     fitted = False
-    for max_lines in (3, 4):
-        for size in range(104, 51, -2):
+    for max_lines in (3, 4, 5):
+        for size in range(108, 57, -2):
             trial_font = _font(size, bold=True)
             trial_lines = _wrap_title(draw, clean, trial_font, max_w, 20)
             trial_h = int(size * 1.2)
@@ -227,6 +227,32 @@ def _designed_canvas(title: str) -> Image.Image:
     return canvas
 
 
+def is_designed_poster(data: bytes) -> bool:
+    try:
+        picture = Image.open(io.BytesIO(data))
+        return picture.size == (900, 1120)
+    except Exception:
+        return False
+
+
+def _craft_letterbox(url: str, opened: Image.Image | None) -> bool:
+    if not opened or not url:
+        return False
+    return ("craftmuseum.seoul.go.kr" in url or "filedown" in url) and opened.width > opened.height * 1.12
+
+
+def _load_official_art(title: str) -> tuple[str, bytes] | None:
+    from util.email_report import _download_picture
+
+    url = official_image_for(title)
+    if not url:
+        return None
+    loaded = _download_picture(url)
+    if not loaded:
+        return None
+    return url, loaded[0]
+
+
 def make_poster(row: dict, art_bytes: bytes | None = None) -> bytes:
     art = _open_art(art_bytes) if art_bytes else None
     if art:
@@ -245,40 +271,73 @@ def make_poster(row: dict, art_bytes: bytes | None = None) -> bytes:
 def ensure_poster(row: dict, fetch_missing: bool = True, force: bool = False) -> str:
     POSTER_DIR.mkdir(parents=True, exist_ok=True)
     path = ROOT / "web" / poster_rel(row)
-    want_official = bool(official_image_for(row.get("title") or ""))
-    art_bytes = None
-    if fetch_missing or want_official:
+    title = row.get("title") or ""
+    want_official = bool(official_image_for(title))
+    saved_url = (row.get("image_url") or "").strip()
+    existing_bytes: bytes | None = None
+    existing_real = False
+    if path.exists() and path.stat().st_size > 2000:
+        try:
+            existing_bytes = path.read_bytes()
+            existing_real = not is_designed_poster(existing_bytes)
+        except OSError:
+            existing_bytes = None
+
+    art_bytes: bytes | None = None
+    art_url = ""
+
+    if want_official:
+        official = _load_official_art(title)
+        if official:
+            art_url, art_bytes = official
+
+    if not art_bytes and (fetch_missing or want_official or force):
         try:
             from util.email_report import find_representative_art
 
             found_url, found_bytes = find_representative_art(row)
             found_bytes = take_unique_art(found_bytes)
             if found_url and found_bytes:
-                row["image_url"] = found_url
-                row["has_art"] = True
+                art_url = found_url
                 art_bytes = found_bytes
-                opened = _open_art(found_bytes)
-                official = official_image_for(row.get("title") or "")
-                row["letterbox"] = bool(official and opened and opened.width > opened.height * 1.15)
-            else:
-                row["image_url"] = ""
-                row["has_art"] = False
         except Exception as exc:
-            LOGGER.info(f"[홈] 작품 사진을 찾지 못했습니다: {(row.get('title') or '')[:30]} / {exc}")
-    elif (row.get("image_url") or "").startswith("http"):
-        try:
-            from util.email_report import _download_picture
+            LOGGER.info(f"[홈] 작품 사진을 찾지 못했습니다: {title[:30]} / {exc}")
 
-            loaded = _download_picture(row["image_url"])
-            art_bytes = take_unique_art(loaded[0] if loaded else None)
-        except Exception:
-            art_bytes = None
+    if not art_bytes and existing_real and existing_bytes and not force:
+        art_bytes = existing_bytes
+        if saved_url.startswith("http"):
+            art_url = saved_url
+        elif want_official:
+            art_url = official_image_for(title)
 
-    if path.exists() and path.stat().st_size > 8000 and not force and not want_official and art_bytes is None:
-        existing = take_unique_art(path.read_bytes())
-        if existing:
-            return poster_rel(row)
+    if art_bytes:
+        opened = _open_art(art_bytes)
+        if art_url:
+            row["image_url"] = art_url
+        elif saved_url.startswith("http"):
+            row["image_url"] = saved_url
+        row["has_art"] = True
+        official_url = official_image_for(title)
+        row["letterbox"] = bool(
+            (official_url and art_url == official_url and opened and opened.width > opened.height * 1.12)
+            or _craft_letterbox(art_url or saved_url, opened)
+        )
+    elif existing_real and existing_bytes:
+        row["has_art"] = True
+        if saved_url.startswith("http"):
+            row["image_url"] = saved_url
+    elif not want_official:
+        row["has_art"] = False
+
+    need_write = force or art_bytes is not None or not path.exists() or (path.exists() and not existing_real)
+    if not need_write and existing_real:
+        row["has_art"] = True
+        if saved_url.startswith("http"):
+            row["image_url"] = saved_url
+        row["letterbox"] = _craft_letterbox(saved_url, _open_art(existing_bytes))
+        return poster_rel(row)
 
     path.write_bytes(make_poster(row, art_bytes))
-    LOGGER.info(f"[홈] {'작품' if art_bytes else '오넥스 그림'} 포스터 저장: {(row.get('title') or '')[:30]}")
+    row["has_art"] = bool(art_bytes)
+    LOGGER.info(f"[홈] {'작품' if art_bytes else '오넥스 그림'} 포스터 저장: {title[:30]}")
     return poster_rel(row)

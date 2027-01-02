@@ -890,7 +890,7 @@ body.open .gcal-icon {
 .name-art.designed b,
 .poster.designed b {
   font-family: "Noto Serif KR", "Cormorant Garamond", serif;
-  font-size: clamp(1.15rem, 3.7vw, 1.65rem);
+  font-size: clamp(1.28rem, 4.1vw, 1.82rem);
   font-weight: 600;
   line-height: 1.3;
   letter-spacing: -0.03em;
